@@ -1,7 +1,9 @@
 # Portfolio de Salma Labidi
 
-Site personnel de Salma Labidi, étudiante en licence E-Business à l’ESSECT.
+Site portfolio statique, adapté à GitHub Pages. Le fichier index.html utilise le portrait dans ssets/salma-labidi.jpg.
 
-Le site est servi depuis `index.html`. Le portrait se trouve dans `assets/salma-labidi.jpg`.
+## Site en ligne
 
-Hébergement prévu : GitHub Pages.
+https://salmalabidi.github.io/portfolio/
+
+Le brouillon de publication LinkedIn est disponible dans PUBLICATION-LINKEDIN.md.
